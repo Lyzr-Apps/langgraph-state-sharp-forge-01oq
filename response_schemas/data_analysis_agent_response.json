@@ -1,0 +1,39 @@
+{
+  "agent_name": "Data Analysis Agent",
+  "agent_id": "699fd41a59ac0da4094a9f84",
+  "description": "Interprets raw data results, performs reasoning, identifies trends, and generates business-level insights and summaries. Stateless worker agent.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "summary": "string",
+    "key_findings": ["string"],
+    "trends": ["string"],
+    "anomalies": ["string"],
+    "recommendations": ["string"],
+    "confidence_level": "string",
+    "data_quality_notes": "string"
+  },
+  "example_response": {
+    "summary": "Revenue grew 23% year-over-year, driven primarily by the Enterprise segment which accounted for 62% of total growth.",
+    "key_findings": [
+      "Total revenue increased from $4.2M to $5.17M (23% YoY growth)",
+      "Enterprise segment contributed $600K of the $970K increase",
+      "Customer acquisition cost decreased 12% while retention improved to 94%"
+    ],
+    "trends": [
+      "Steady upward trajectory in Enterprise segment over last 4 quarters",
+      "SMB segment showing signs of plateau with flat growth in Q3-Q4"
+    ],
+    "anomalies": [
+      "Unusual spike in returns during March 2025 (3x normal rate)"
+    ],
+    "recommendations": [
+      "Increase investment in Enterprise sales team given strong growth trajectory",
+      "Investigate March returns spike for root cause analysis",
+      "Consider pricing strategy refresh for SMB segment to reignite growth"
+    ],
+    "confidence_level": "high",
+    "data_quality_notes": "Data covers full fiscal year with no missing periods. Revenue figures are net of returns."
+  }
+}

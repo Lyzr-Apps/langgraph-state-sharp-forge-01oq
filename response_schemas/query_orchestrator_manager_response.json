@@ -1,0 +1,72 @@
+{
+  "agent_name": "Query Orchestrator Manager",
+  "agent_id": "699fd43647668751fae4c929",
+  "description": "Coordinates sub-agents, maintains conversation memory and state, routes user queries to the appropriate sub-agent, and aggregates results into unified business answers.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "answer": "string",
+    "sql_query": "string",
+    "query_description": "string",
+    "columns": [
+      "string"
+    ],
+    "data": [
+      {
+        "values": [
+          "string"
+        ]
+      }
+    ],
+    "key_findings": [
+      "string"
+    ],
+    "trends": [
+      "string"
+    ],
+    "recommendations": [
+      "string"
+    ],
+    "agents_used": [
+      "string"
+    ],
+    "reasoning": "string",
+    "confidence": "string",
+    "follow_up_suggestions": [
+      "string"
+    ]
+  },
+  "example_response": {
+    "answer": "The unified narrative answer to the user's question",
+    "sql_query": "The SQL query that was generated (if applicable)",
+    "query_description": "Description of what the SQL query does",
+    "columns": [
+      "sample string"
+    ],
+    "data": [
+      {
+        "values": [
+          "sample string"
+        ]
+      }
+    ],
+    "key_findings": [
+      "sample string"
+    ],
+    "trends": [
+      "sample string"
+    ],
+    "recommendations": [
+      "sample string"
+    ],
+    "agents_used": [
+      "sample string"
+    ],
+    "reasoning": "Explanation of the orchestration logic and agent routing",
+    "confidence": "Overall confidence level: high, medium, low",
+    "follow_up_suggestions": [
+      "sample string"
+    ]
+  }
+}

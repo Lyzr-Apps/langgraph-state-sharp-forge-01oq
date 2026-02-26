@@ -1,0 +1,30 @@
+{
+  "agent_name": "Snowflake Data Agent",
+  "agent_id": "699fd41a1b9c208ae66312f6",
+  "description": "Generates SQL queries from natural language, executes them against Snowflake, and returns structured data results. Stateless worker agent.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "sql_query": "string",
+    "query_description": "string",
+    "tables_referenced": ["string"],
+    "columns": ["string"],
+    "data": [{"values": ["string"]}],
+    "row_count": "number",
+    "complexity": "string",
+    "assumptions": "string",
+    "status": "string"
+  },
+  "example_response": {
+    "sql_query": "SELECT product_name, SUM(revenue) AS total_revenue FROM sales.orders GROUP BY product_name ORDER BY total_revenue DESC LIMIT 10;",
+    "query_description": "Retrieves the top 10 products by total revenue from the sales orders table",
+    "tables_referenced": ["sales.orders"],
+    "columns": ["product_name", "total_revenue"],
+    "data": [{"values": ["Widget Pro", "1250000"]}],
+    "row_count": 10,
+    "complexity": "simple",
+    "assumptions": "Assumed revenue column represents net revenue after returns",
+    "status": "success"
+  }
+}
